@@ -16,11 +16,11 @@ primary_position: "AI Engineer @ Presight"
 
 # Numbers shown in the stats strip on the hero card.
 stats:
-  - value: "5+"
+  - value: "4+"
     label: "Years Industry"
   - value: "4"
     label: "Countries"
-  - value: "3"
+  - value: "2"
     label: "Continents"
 
 positions:
@@ -43,10 +43,10 @@ orcid: 0000-0002-9050-5736
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    AI Engineer at Presight and Ph.D. physicist with a mathematics background and 3+ years in quantitative finance at Rabobank, building data pipelines, pricing libraries, and ML models on large-scale financial datasets. Experienced in cloud deployment (Databricks, Azure), LLM/RAG applications, and reinforcement learning. Maintainer of Awesome Python (290k+ GitHub stars). Creator of open-source projects including <a href="https://github.com/JinyangWang27/docwallet">DocWallet</a>, <a href="https://github.com/JinyangWang27/people-context">people-context</a>, <a href="https://github.com/JinyangWang27/realm-kit">RealmKit</a> and <a href="https://github.com/JinyangWang27/awesome-chinese-metaphysics">Awesome Chinese Metaphysics</a>.
+    AI Engineer at Presight and Ph.D. physicist with a mathematics background and 3+ years in quantitative finance at Rabobank, building data pipelines, pricing libraries, and ML models on large-scale financial datasets. Experienced in cloud deployment (Databricks, Azure), LLM/RAG applications, and reinforcement learning. Maintainer of Awesome Python (330k+ GitHub stars). Creator of open-source projects including <a href="https://github.com/JinyangWang27/docwallet">DocWallet</a>, <a href="https://github.com/JinyangWang27/people-context">people-context</a>, <a href="https://github.com/JinyangWang27/realm-kit">RealmKit</a>, <a href="https://jinyangwang27.github.io/uae-cashback-cards/">UAE Cashback Cards</a> and <a href="https://github.com/JinyangWang27/awesome-chinese-metaphysics">Awesome Chinese Metaphysics</a>.
   </p>
   <p>
-    CFA Level 2 candidate, PMP
+    CFA Level 2 passed, PMP
   </p>
 
 portrait_url: /assets/images/photos/portrait.jpg
@@ -76,8 +76,8 @@ experience:
   position: AI Engineer
   date: Oct. 2026 - Present
 - name: NMDC Group
-  position: Dredging Development Modeller
-  date: Oct. 2025 - Oct. 2026
+  position: Dredging Modelling Engineer
+  date: Oct. 2025 - Sep. 2026
 - name: Rabobank
   logo: /assets/images/badges/rabo.png
   position: Quantitative Researcher / Treasury Modeller

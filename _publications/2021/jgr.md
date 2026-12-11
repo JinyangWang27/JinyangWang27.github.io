@@ -1,5 +1,5 @@
 ---
-title: "Turbidity maxima in estuarine networks: Dependence on fluvial sediment input and local deepening/narrowing with an exploratory model"
+title: "Mechanisms Controlling the Distribution of Net Water Transport in Estuarine Networks"
 date: 2021-12-20 00:01:00 +0800
 selected: true
 pub: "Journal of Geophysical Research: Oceans"
@@ -14,5 +14,5 @@ authors:
   - Yoeri M. Dijkstra
   - Huib E. de Swart
 links:
-  Paper: https://doi.org/10.1029/2021JC017982jgr
+  Paper: https://doi.org/10.1029/2021JC017982
 ---
